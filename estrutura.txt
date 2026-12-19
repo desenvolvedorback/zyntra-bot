@@ -1,0 +1,73 @@
+ZYNTRA-BOT/
+├── index.js
+├── package.json
+├── .env.example
+├── .gitignore
+├── README.md
+├── storage/
+│   └── sessions/
+├── src/
+│   ├── config/
+│   │   ├── config.json
+│   │   └── env.js
+│   ├── security/
+│   │   ├── security.js
+│   │   ├── validator.js
+│   │   └── license.js
+│   ├── api/
+│   │   ├── errors.js
+│   │   ├── routes.js
+│   │   └── client.js
+│   ├── database/
+│   │   └── db.js
+│   ├── utils/
+│   │   ├── logger.js
+│   │   ├── media.js
+│   │   └── theme.js
+│   ├── connection/
+│   │   ├── session.js
+│   │   └── whatsapp.js
+│   ├── handlers/
+│   │   ├── commands.js
+│   │   ├── messages.js
+│   │   └── events.js
+│   └── commands/
+│       ├── owner/
+│       │   ├── config.js
+│       │   └── owner.js
+│       ├── general/
+│       │   ├── menu.js
+│       │   ├── ping.js
+│       │   ├── status.js
+│       │   ├── info.js
+│       │   ├── help.js
+│       │   ├── apistatus.js
+│       │   ├── planos.js
+│       │   └── documentacao.js
+│       ├── ai/
+│       │   ├── gpt.js
+│       │   ├── gemini.js
+│       │   ├── claude.js
+│       │   ├── imagine.js
+│       │   └── tts.js
+│       ├── media/
+│       │   ├── sticker.js
+│       │   ├── stickerAudio.js
+│       │   ├── attp.js
+│       │   ├── brat.js
+│       │   ├── play.js
+│       │   ├── tiktok.js
+│       │   └── instagram.js
+│       ├── tools/
+│       │   ├── audiotxt.js
+│       │   ├── qrcode.js
+│       │   ├── cep.js
+│       │   ├── cnpj.js
+│       │   ├── clima.js
+│       │   └── encurtar.js
+│       └── fun/
+│           ├── logo.js
+│           └── perfilff.js
+└── tests/
+    ├── license.test.js
+    └── client.test.js

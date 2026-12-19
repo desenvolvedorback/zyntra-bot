@@ -1,0 +1,13 @@
+{
+  "prefix": "1",
+  "prefixOverridden": true,
+  "prefixEnabled": true,
+  "botName": "ZYNTRA BOT",
+  "ownerNumber": "",
+  "antiSpam": true,
+  "spamLimit": 5,
+  "spamWindowMs": 7000,
+  "welcomeEnabled": true,
+  "goodbyeEnabled": true,
+  "maxMediaBytes": 16777216
+}
