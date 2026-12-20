@@ -49,8 +49,6 @@ zyntra-bot/
     Uma chave válida da Zyntra API (x-api-key)
 
     Passo a passo:
-    Clone o repositório:
-    Bash git clone [https://github.com/desenvolvedorback/zyntra-bot.git](https://github.com/desenvolvedorback/zyntra-bot.git)
     
     cd zyntra-bot
     Instale as dependências:
